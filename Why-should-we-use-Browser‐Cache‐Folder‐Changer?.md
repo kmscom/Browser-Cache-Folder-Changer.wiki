@@ -12,7 +12,7 @@ The primary benefit of using a RAM disk drive for a web browser cache folder is 
 * **Reduced disk wear and tear:** By offloading the cache to RAM, you lessen the read/write operations on your primary storage device, potentially extending its lifespan. 
 
 **Potential downsides:**
-* **Limited capacity:**
+* **Limited capacity:** RAM is a valuable resource in a computer.
 * **Cost:** RAM is typically more expensive than traditional storage, so using a large portion of it for a browser cache might not be practical for everyone. 
 * **Data loss on power outage:** As RAM is volatile memory, any data stored on a RAM disk will be lost when your computer shuts down unexpectedly.
 
