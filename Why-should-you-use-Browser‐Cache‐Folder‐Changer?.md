@@ -36,7 +36,7 @@ Using a RAM disk for a web browser's cache folder offers several significant ben
 
 While the benefits are clear, it's important to note that modern SSDs have significantly reduced the performance gap between storage and RAM. However, **for users with excess RAM and a desire to optimize their browsing experience while potentially extending their SSD's lifespan, using a RAM disk for browser cache remains a viable option**[1][3].
 
-Reference:
+### Reference:
 * [1] [The advantages of a RAMdisk | PCSPECIALIST](https://www.pcspecialist.co.uk/forums/threads/the-advantages-of-a-ramdisk.80688/)
 * [2] [Better browsing with RAMDisk? : r/firefox - Reddit](https://www.reddit.com/r/firefox/comments/fr4697/better_browsing_with_ramdisk/)
 * [3] [What is RAM Disk? Benefits and Drawbacks of RAM Drive](https://storedbits.com/what-is-ram-disk/)
