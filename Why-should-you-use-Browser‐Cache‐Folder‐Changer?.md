@@ -20,19 +20,19 @@ The primary benefit of using a RAM disk drive for a web browser cache folder is 
 Using a RAM disk for a web browser's cache folder offers several significant benefits:
 
 ### Performance Improvement
-**1. Faster browsing experience:** RAM disks provide extremely low latency (in nanoseconds) compared to SSDs and HDDs (in microseconds and milliseconds)[1][3]. This results in a snappier and more responsive browsing experience, especially when revisiting previously cached pages.
-**2. Improved scrolling and media content loading:** Users report noticeable improvements in scrolling performance and loading of media-heavy websites like Facebook, Instagram, and Discord[2].
+* **Faster browsing experience:** RAM disks provide extremely low latency (in nanoseconds) compared to SSDs and HDDs (in microseconds and milliseconds)[1][3]. This results in a snappier and more responsive browsing experience, especially when revisiting previously cached pages.
+* **Improved scrolling and media content loading:** Users report noticeable improvements in scrolling performance and loading of media-heavy websites like Facebook, Instagram, and Discord[2].
 
 ### SSD Lifespan Extension
-**1. Reduced wear on SSDs:** Browser caches consist of numerous small files that change frequently. By moving these files to a RAM disk, you significantly reduce the number of write operations on your SSD, helping to extend its lifespan[1][6].
-**2. Offloading write-heavy operations:** RAM disks are ideal for handling the frequent writes associated with browser caches, sparing your SSD from this potentially damaging activity[3].
+* **Reduced wear on SSDs:** Browser caches consist of numerous small files that change frequently. By moving these files to a RAM disk, you significantly reduce the number of write operations on your SSD, helping to extend its lifespan[1][6].
+* **Offloading write-heavy operations:** RAM disks are ideal for handling the frequent writes associated with browser caches, sparing your SSD from this potentially damaging activity[3].
 
 ### System Optimization
-**1. Efficient use of excess RAM:** In systems with more RAM than typically needed, allocating a portion to a RAM disk (e.g., 1GB out of 16GB) can make use of otherwise unused memory without impacting overall system performance[1].
-**2. Reduced disk activity:** By moving the cache to RAM, you decrease the amount of disk activity, which can be particularly beneficial for systems with slower storage devices[5].
+* **Efficient use of excess RAM:** In systems with more RAM than typically needed, allocating a portion to a RAM disk (e.g., 1GB out of 16GB) can make use of otherwise unused memory without impacting overall system performance[1].
+* **Reduced disk activity:** By moving the cache to RAM, you decrease the amount of disk activity, which can be particularly beneficial for systems with slower storage devices[5].
 
 ### Security and Privacy
-**1. Automatic cache clearing:** Since RAM disks are volatile, their contents are automatically erased upon system shutdown or restart. This can be a privacy advantage as it ensures that browsing data doesn't persist on the storage device[4].
+* **Automatic cache clearing:** Since RAM disks are volatile, their contents are automatically erased upon system shutdown or restart. This can be a privacy advantage as it ensures that browsing data doesn't persist on the storage device[4].
 
 While the benefits are clear, it's important to note that modern SSDs have significantly reduced the performance gap between storage and RAM. However, **for users with excess RAM and a desire to optimize their browsing experience while potentially extending their SSD's lifespan, using a RAM disk for browser cache remains a viable option**[1][3].
 
