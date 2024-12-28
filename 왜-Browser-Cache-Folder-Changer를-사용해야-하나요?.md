@@ -1,6 +1,6 @@
 브라우저 캐시 폴더 변경기를 사용하면 Microsoft Edge 또는 Google Chrome과 같은 유명 웹 브라우저의 캐시 폴더를 쉽게 변경할 수 있습니다. 그렇다면 RAM 드라이브로 웹 브라우저 캐시 폴더를 변경해야 하는 이유는 무엇일까요? LLM 모델이 내놓은 답변은 다음과 같습니다.
 
-# 웹 브라우저의 캐시 폴더에 RAM 디스크 드라이브를 사용하면 어떤 이점이 있습니까?
+# RAM 디스크 드라이브에 웹 브라우저의 캐시 폴더를 저장하면 어떤 이점이 있나요?
 
 ## [Google AI Overview](https://support.google.com/websearch?p=ai_overviews&hl=en)의 답변
 ### 웹 브라우저 캐시 폴더에 RAM 디스크 드라이브를 사용할 때 얻을 수 있는 주요 이점
