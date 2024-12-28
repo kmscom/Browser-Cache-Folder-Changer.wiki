@@ -1,5 +1,5 @@
-Browser Cache Folder Changer makes it easy to change the cache folder of famous web browsers such as Microsoft Edge or Google Chrome.
-Then, why should I change the web browser cache folder under RAM drive?
+**Browser Cache Folder Changer** makes it easy to change the cache folder of famous web browsers such as Microsoft Edge or Google Chrome.
+Then, why should you change the web browser cache folder under RAM drive?
 Here are answers from the famous LLM models.
 
 # What is the benefit of using a RAM disk drive for a web browser cache folder?
