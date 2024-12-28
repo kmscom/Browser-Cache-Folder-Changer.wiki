@@ -1,6 +1,6 @@
 브라우저 캐시 폴더 변경기를 사용하면 Microsoft Edge 또는 Google Chrome과 같은 유명 웹 브라우저의 캐시 폴더를 쉽게 변경할 수 있습니다. 그렇다면 RAM 드라이브로 웹 브라우저 캐시 폴더를 변경해야 하는 이유는 무엇일까요? LLM 모델이 내놓은 답변은 다음과 같습니다.
 
-# 웹 브라우저 캐시 폴더에 RAM 디스크 드라이브를 사용하면 어떤 이점이 있습니까?
+# 웹 브라우저의 캐시 폴더에 RAM 디스크 드라이브를 사용하면 어떤 이점이 있습니까?
 
 ## [Google AI Overview](https://support.google.com/websearch?p=ai_overviews&hl=en)의 답변
 ### 웹 브라우저 캐시 폴더에 RAM 디스크 드라이브를 사용할 때 얻을 수 있는 주요 이점
@@ -22,8 +22,18 @@
 ### 시스템 최적화
 * **과잉 RAM의 효율적인 사용:** 일반적으로 필요한 RAM보다 더 많은 RAM을 가진 시스템에서는 RAM 디스크에 일부를 할당하면(예: 16GB 중 1GB) 전체 시스템 성능에 영향을 미치지 않으면서 사용하지 않는 메모리를 사용할 수 있습니다[1].
 * **디스크 활동 감소:** 캐시를 RAM으로 이동시키면 디스크 활동의 양을 줄일 수 있으며, 이는 저장 장치가 느린 시스템에 특히 유용할 수 있습니다[5].
-
 ### 보안 및 개인정보 보호
 * **자동 캐시 지우기:** RAM 디스크는 휘발성이 강하기 때문에 시스템 종료 또는 재시작 시 콘텐츠가 자동으로 지워집니다. 이는 저장 장치에서 브라우징 데이터가 지속되지 않도록 보장하기 때문에 프라이버시 이점이 될 수 있습니다[4].
 
 장점은 분명하지만 최신 SSD는 스토리지와 RAM 간의 성능 격차를 크게 줄였습니다. 그러나 RAM이 과도하고 SSD의 수명을 연장하면서 브라우징 경험을 최적화하려는 욕구가 있는 사용자에게는 브라우저 캐시에 RAM 디스크를 사용하는 것이 여전히 유효한 옵션입니다[1][3].
+
+### 참고자료
+* [1] [The advantages of a RAMdisk | PCSPECIALIST](https://www.pcspecialist.co.uk/forums/threads/the-advantages-of-a-ramdisk.80688/)
+* [2] [Better browsing with RAMDisk? : r/firefox - Reddit](https://www.reddit.com/r/firefox/comments/fr4697/better_browsing_with_ramdisk/)
+* [3] [What is RAM Disk? Benefits and Drawbacks of RAM Drive](https://storedbits.com/what-is-ram-disk/)
+* [4] [Why use a RAM disk? - Eileen's Lounge](https://eileenslounge.com/viewtopic.php?t=39374)
+* [5] [Best use of a RAM disk? - Server Fault](https://serverfault.com/questions/44248/best-use-of-a-ram-disk)
+* [6] [How to improve your computer performance and SSD life span with ...](https://www.softperfect.com/articles/how-to-boost-computer-performance-with-ramdisk/)
+* [7] [Why would a RAMdisk be used today? - Super User](https://superuser.com/questions/34433/why-would-a-ramdisk-be-used-today)
+* [8] [Uses For A Ram Disk? : r/techsupport - Reddit](https://www.reddit.com/r/techsupport/comments/tbiibp/uses_for_a_ram_disk/)
+* [9] [Faster Browsing With RAM Disks - Hackaday](https://hackaday.com/2008/11/20/faster-browsing-with-ram-disks/)
